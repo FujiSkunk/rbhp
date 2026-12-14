@@ -1,0 +1,6 @@
+(killingjar
+	(upgrade_version 1)
+	(midi_file "songs_upgrades/killingjar_plus.mid")
+	(song_id 1005279)
+   ;(rbhp_author FujiSkunk (keys))
+   ;(rbhp_version 1))

@@ -2,6 +2,6 @@
    (upgrade_version 1)
    (midi_file "songs_upgrades/runnindownadream_plus.mid")
    (song_id 1005760)
-   ;(rbhp_harmonies_author Espher (harmonies); FujiSkunk)
+   ;(rbhp_harmonies_author Espher (harmonies); FujiSkunk (keys))
   ;(rbhp_version 1)
 )
